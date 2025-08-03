@@ -1,0 +1,2 @@
+# Praticando_Pandas_criando_tabulações_com_groupby
+Utilizando groupby no python
